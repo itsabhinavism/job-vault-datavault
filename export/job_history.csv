@@ -998,7 +998,6 @@
 2026-10-13,lever_zeta,8bd120c7-51aa-4fc9-a50e-37d6e19f0935,ZETA,Senior Data Reliability Engineer,Basking Ridge,open
 2026-10-14,smartrecruiters_freshworks,744000148527409,FRESHWORKS,"Product Marketing Manager, Freshservice Platform","Boston, US",closed
 2026-10-14,smartrecruiters_freshworks,744000149032301,FRESHWORKS,"Product Marketing Manager, Freshservice Platform","San Mateo, US",closed
-2026-10-14,smartrecruiters_freshworks,744000155316667,FRESHWORKS,Principal - Solution Engineering,"London, UK",open
 2026-10-14,smartrecruiters_freshworks,744000148527409,FRESHWORKS,"Product Marketing Manager, Freshservice Platform","Boston, US",closed
 2026-10-14,smartrecruiters_freshworks,744000149032301,FRESHWORKS,"Product Marketing Manager, Freshservice Platform","San Mateo, US",closed
 2026-10-14,smartrecruiters_freshworks,744000155316667,FRESHWORKS,Principal - Solution Engineering,"London, UK",open
@@ -1373,7 +1372,6 @@
 2026-11-06,smartrecruiters_freshworks,744000159838649,FRESHWORKS,Lead - Account Executive (m/f/d),"Berlin, Germany",open
 2026-11-06,smartrecruiters_freshworks,744000159828419,FRESHWORKS,Senior Manager - Sales (Expansion) (m/f/d),"Berlin, Germany",open
 2026-11-06,greenhouse_razorpay,4736136005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Senior Associate, Mid Market Sales","Bengaluru, India",closed
-2026-11-06,greenhouse_razorpay,4746944005,RAZORPAY SOFTWARE PRIVATE LIMITED,Engineering Manager,"Bengaluru, India",open
 2026-11-06,greenhouse_razorpay,4736136005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Senior Associate, Mid Market Sales","Bengaluru, India",closed
 2026-11-06,greenhouse_razorpay,4746944005,RAZORPAY SOFTWARE PRIVATE LIMITED,Engineering Manager,"Bengaluru, India",open
 2026-11-06,lever_zeta,f43a76bd-ec4e-4b4b-a331-93d5d85434a5,ZETA,Corporate Risk and Compliance - Associate II,"Bengaluru, India",closed
@@ -1588,7 +1586,6 @@
 2026-11-19,smartrecruiters_freshworks,744000149736389,FRESHWORKS,Director - Global Talent Management,"San Mateo, US",closed
 2026-11-19,smartrecruiters_freshworks,744000150461415,FRESHWORKS,Technical Curriculum Developer,"San Mateo, US",closed
 2026-11-19,smartrecruiters_freshworks,744000150458940,FRESHWORKS,Technical Curriculum Developer,"Boston, US",closed
-2026-11-19,smartrecruiters_freshworks,744000139157999,FRESHWORKS,Lead - Solution Engineer,"Boston, US",closed
 2026-11-19,smartrecruiters_freshworks,744000139157259,FRESHWORKS,Lead - Solution Engineer,"San Mateo, US",closed
 2026-11-19,smartrecruiters_freshworks,744000151674109,FRESHWORKS,"Senior Solution Architect, Professional Services","Boston, US",closed
 2026-11-19,smartrecruiters_freshworks,744000151673419,FRESHWORKS,"Senior Solution Architect, Professional Services","San Mateo, US",closed
@@ -2003,14 +2000,12 @@
 2026-12-05,greenhouse_razorpay,4741281005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Cluster Manager, Enterprise Sales - Bank & Direct","Bengaluru, India",closed
 2026-12-05,greenhouse_razorpay,4741230005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Regional Manager, Enterprise Sales - Bank & Direct","Mumbai, India",closed
 2026-12-05,greenhouse_razorpay,4731054005,RAZORPAY SOFTWARE PRIVATE LIMITED,Frontend Engineer ,"Bengaluru, India",closed
-2026-12-05,greenhouse_razorpay,4750978005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Junior Analyst, Risk Management","Bengaluru, India",open
 2026-12-05,greenhouse_razorpay,4754975005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Senior Manager, Banking Alliances","Bengaluru, India",closed
 2026-12-05,greenhouse_razorpay,4753866005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Associate Director, Risk Management ","Bengaluru, India",closed
 2026-12-05,greenhouse_razorpay,4756321005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Associate Manager, Emerging Business (Key Accounts)","Bengaluru, India",closed
 2026-12-05,greenhouse_razorpay,4758202005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Manager, Product Marketing","Bengaluru, India",closed
 2026-12-05,greenhouse_razorpay,4757678005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Associate, Business Operations","Bengaluru, India",closed
 2026-12-05,greenhouse_razorpay,4749790005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Manager, Events Marketing",Malaysia,open
-2026-12-05,greenhouse_razorpay,4759451005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Manager, Key Accounts","Bengaluru, India",open
 2026-12-05,greenhouse_razorpay,4759467005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Senior Associate, Emerging Business","Bengaluru, India",open
 2026-12-05,greenhouse_razorpay,4759910005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Senior Associate, Emerging Business","Bengaluru, India",open
 2026-12-05,greenhouse_razorpay,4759912005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Senior Associate, Emerging Business","Bengaluru, India",open
@@ -2041,3 +2036,10 @@
 2026-12-05,lever_zeta,4dfd3df1-9520-4e20-9b9b-3a1fa80ad323,ZETA,Site Reliability Engineer II,"Hyderabad, India",open
 2026-12-05,lever_zeta,078ed081-2d3e-4120-ab19-36063272cf8d,ZETA,Lead UX Designer,"Bengaluru, India",closed
 2026-12-05,lever_zeta,331526ff-cb2d-4b93-a812-ff37ebb7edc2,ZETA,Intern - People Partner,"Bengaluru, India",open
+2026-12-08,smartrecruiters_freshworks,744000139157999,FRESHWORKS,Lead - Solution Engineer,"Boston, US",open
+2026-12-08,smartrecruiters_freshworks,744000155316667,FRESHWORKS,Principal - Solution Engineering,"London, UK",closed
+2026-12-08,greenhouse_razorpay,4750978005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Junior Analyst, Risk Management","Bengaluru, India",closed
+2026-12-08,greenhouse_razorpay,4746944005,RAZORPAY SOFTWARE PRIVATE LIMITED,Engineering Manager,"Bengaluru, India",closed
+2026-12-08,greenhouse_razorpay,4759451005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Manager, Key Accounts","Bengaluru, India",closed
+2026-12-08,greenhouse_razorpay,4759101005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Associate, Performance Marketing","Bengaluru, India",open
+2026-12-08,greenhouse_razorpay,4759906005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Senior Associate, Emerging Business","Bengaluru, India",open
