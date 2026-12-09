@@ -1,4 +1,16 @@
 ﻿change_id,batch_date,source,company_name,title,change_type,changed_fields,occurred_at
+1468,2026-12-10,smartrecruiters_freshworks,FRESHWORKS,"Senior Director, Marketing Intelligence & Decision Science",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-09 19:01:09.606391
+1467,2026-12-10,smartrecruiters_freshworks,FRESHWORKS,Lead Account Manager (Customer Expansion & Retention),CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-09 19:01:09.606391
+1466,2026-12-10,smartrecruiters_freshworks,FRESHWORKS,Deal Desk Strategist ,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-09 19:01:09.606391
+1465,2026-12-10,smartrecruiters_freshworks,FRESHWORKS,Lead - Solution Engineer,NEW,,2026-12-09 19:01:09.606391
+1464,2026-12-10,smartrecruiters_freshworks,FRESHWORKS,Lead - Solution Engineer,NEW,,2026-12-09 19:01:09.606391
+1463,2026-12-10,smartrecruiters_freshworks,FRESHWORKS,"Senior Director, Marketing Intelligence & Decision Science",NEW,,2026-12-09 19:01:09.606391
+1462,2026-12-10,lever_zeta,ZETA,Site Reliability Engineer- II,NEW,,2026-12-09 19:01:09.606391
+1461,2026-12-10,lever_cred,CRED,lending partnerships,NEW,,2026-12-09 19:01:09.606391
+1460,2026-12-10,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Senior Manager, Key Accounts",UPDATED,"{""updated_at"": {""from"": ""2026-12-08T11:19:56-05:00"", ""to"": ""2026-12-08T23:55:56-05:00""}}",2026-12-09 19:01:09.606391
+1459,2026-12-10,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Senior Associate, Emerging Business",NEW,,2026-12-09 19:01:09.606391
+1458,2026-12-10,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Manager, Enterprise Partnership",NEW,,2026-12-09 19:01:09.606391
+1457,2026-12-10,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Associate Business Analyst,NEW,,2026-12-09 19:01:09.606391
 1456,2026-12-09,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Senior Associate, Emerging Business",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-08 19:01:14.685734
 1455,2026-12-09,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Associate, Performance Marketing",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-08 19:01:14.685734
 1454,2026-12-09,lever_cred,CRED,contact centre platform specialist,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-08 19:01:14.685734
@@ -487,15 +499,3 @@
 971,2026-10-31,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Product Marketing Manager, II",NEW,,2026-10-30 19:01:36.602026
 970,2026-10-31,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Communication Designer,NEW,,2026-10-30 19:01:36.602026
 969,2026-10-31,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Associate Manager, Banking Alliances",NEW,,2026-10-30 19:01:36.602026
-968,2026-10-30,smartrecruiters_freshworks,FRESHWORKS,Corporate Strategy Manager (Consulting & Strategy),CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-10-29 19:02:18.453234
-967,2026-10-30,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Senior Associate, Mid Market Sales",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-10-29 19:02:18.453234
-966,2026-10-30,smartrecruiters_freshworks,FRESHWORKS,Channel Partner Manager - France & Nordics,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-10-29 19:02:18.453234
-965,2026-10-30,smartrecruiters_freshworks,FRESHWORKS,Senior Manager - Employee Relations,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-10-29 19:02:18.453234
-964,2026-10-30,smartrecruiters_freshworks,FRESHWORKS,Lead - Customer Success,NEW,,2026-10-29 19:02:18.453234
-963,2026-10-30,smartrecruiters_freshworks,FRESHWORKS,Lead - Account Management,NEW,,2026-10-29 19:02:18.453234
-962,2026-10-30,smartrecruiters_freshworks,FRESHWORKS,Senior Engineering Manager - Billing Platform,NEW,,2026-10-29 19:02:18.453234
-961,2026-10-30,lever_cred,CRED,regional collection manager bangalore - flows,NEW,,2026-10-29 19:02:18.453234
-960,2026-10-30,lever_cred,CRED,area collections manager hyderabad -flows,NEW,,2026-10-29 19:02:18.453234
-959,2026-10-30,lever_cred,CRED,area collections manager chennai- flows,NEW,,2026-10-29 19:02:18.453234
-958,2026-10-30,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Senior Manager, Strategic Accounts",NEW,,2026-10-29 19:02:18.453234
-957,2026-10-30,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Manager II - Ads ,NEW,,2026-10-29 19:02:18.453234
