@@ -1,4 +1,10 @@
 ﻿change_id,batch_date,source,company_name,title,change_type,changed_fields,occurred_at
+1519,2026-12-15,smartrecruiters_freshworks,FRESHWORKS,Lead - Channel Sales,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-14 19:01:21.225453
+1518,2026-12-15,smartrecruiters_freshworks,FRESHWORKS,Manager - Inside Sales,NEW,,2026-12-14 19:01:21.225453
+1517,2026-12-15,lever_cred,CRED,"business analyst – business finance, strategy, and ir",NEW,,2026-12-14 19:01:21.225453
+1516,2026-12-15,lever_cred,CRED,associate legal counsel,NEW,,2026-12-14 19:01:21.225453
+1515,2026-12-15,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Senior Product Manager,NEW,,2026-12-14 19:01:21.225453
+1514,2026-12-15,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Lead Software Development Engineer,NEW,,2026-12-14 19:01:21.225453
 1513,2026-12-14,smartrecruiters_freshworks,FRESHWORKS,Enterprise Account Manager,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-13 19:01:06.883700
 1512,2026-12-14,smartrecruiters_freshworks,FRESHWORKS,Enterprise Account Manager,NEW,,2026-12-13 19:01:06.883700
 1511,2026-12-13,smartrecruiters_freshworks,FRESHWORKS,Lead - Solution Engineer,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-13 06:56:51.001551
@@ -493,9 +499,3 @@
 1022,2026-11-05,smartrecruiters_freshworks,FRESHWORKS,Business Development Manager,NEW,,2026-11-05 09:07:19.052738
 1021,2026-11-05,smartrecruiters_freshworks,FRESHWORKS,Account Executive - Enterprise (SLED),NEW,,2026-11-05 09:07:19.052738
 1020,2026-11-05,smartrecruiters_freshworks,FRESHWORKS,Account Executive - Enterprise (SLED),NEW,,2026-11-05 09:07:19.052738
-1019,2026-11-05,smartrecruiters_freshworks,FRESHWORKS,Lead - Account Manager (Italian and Spanish Speaking),NEW,,2026-11-05 09:07:19.052738
-1018,2026-11-05,smartrecruiters_freshworks,FRESHWORKS,"Vice President & Deputy General Counsel, Corporate",NEW,,2026-11-05 09:07:19.052738
-1017,2026-11-05,lever_zeta,ZETA,Senior Site Reliability Engineer,NEW,,2026-11-05 09:07:19.052738
-1016,2026-11-05,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Staff Product Manager,NEW,,2026-11-05 09:07:19.052738
-1015,2026-11-05,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Associate Manager, Startup Hunting",NEW,,2026-11-05 09:07:19.052738
-1014,2026-11-05,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Analyst, Risk Management",NEW,,2026-11-05 09:07:19.052738
