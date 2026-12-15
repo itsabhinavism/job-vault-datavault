@@ -1122,7 +1122,6 @@
 2026-10-22,greenhouse_razorpay,4736585005,RAZORPAY SOFTWARE PRIVATE LIMITED,Senior Product Manager,"Bengaluru, India",open
 2026-10-22,lever_zeta,66fc10b7-8b22-4cf2-8d9a-557f9d517bbc,ZETA,Executive Assistant,"Bengaluru, India",closed
 2026-10-22,lever_zeta,95e45b27-6712-47ba-8944-1253791e7896,ZETA,Manager - Employer Branding & Communications,"Bengaluru, India",open
-2026-10-22,lever_zeta,1dabb3c8-c477-4ee5-b300-dbf5d13b7fa9,ZETA,Manager/ Sr. Manager – Learning & Org Development,"Bengaluru, India",open
 2026-10-22,lever_zeta,66fc10b7-8b22-4cf2-8d9a-557f9d517bbc,ZETA,Executive Assistant,"Bengaluru, India",closed
 2026-10-22,lever_zeta,95e45b27-6712-47ba-8944-1253791e7896,ZETA,Manager - Employer Branding & Communications,"Bengaluru, India",open
 2026-10-22,lever_zeta,1dabb3c8-c477-4ee5-b300-dbf5d13b7fa9,ZETA,Manager/ Sr. Manager – Learning & Org Development,"Bengaluru, India",open
@@ -1916,7 +1915,6 @@
 2026-12-05,smartrecruiters_freshworks,744000144138279,FRESHWORKS,Account Executive - Enterprise (SLED),"Seattle, US",open
 2026-12-05,smartrecruiters_freshworks,744000142843669,FRESHWORKS,Solution Architect,"Chennai, India",open
 2026-12-05,smartrecruiters_freshworks,744000141973031,FRESHWORKS,Lead - Solution Engineer,"San Mateo, US",open
-2026-12-05,smartrecruiters_freshworks,744000141842029,FRESHWORKS,Lead - Business Systems Services,"Chennai, India",open
 2026-12-05,smartrecruiters_freshworks,744000151772990,FRESHWORKS,Lead Software Engineer - Site Reliability,"Hyderabad, India",closed
 2026-12-05,smartrecruiters_freshworks,744000156811876,FRESHWORKS,Channel Sales Manager - UK & Northern Europe,"London, UK",closed
 2026-12-05,smartrecruiters_freshworks,744000159089985,FRESHWORKS,Senior Account Executive - Inside Sales,"Chennai, India",closed
@@ -2025,7 +2023,6 @@
 2026-12-09,smartrecruiters_freshworks,744000162404329,FRESHWORKS,Mid-Market Account Manager,"Boston, US",closed
 2026-12-09,smartrecruiters_freshworks,744000165908179,FRESHWORKS,Advisory Account Manager,"Bengaluru, India",open
 2026-12-09,smartrecruiters_freshworks,744000165849299,FRESHWORKS,Mid-Market Account Executive,"San Mateo, US",open
-2026-12-09,smartrecruiters_freshworks,744000165847815,FRESHWORKS,Mid-Market Account Executive ,"Boston, US",open
 2026-12-09,smartrecruiters_freshworks,744000165846366,FRESHWORKS,Mid-Market Account Manager,"San Mateo, US",open
 2026-12-09,smartrecruiters_freshworks,744000165846999,FRESHWORKS,Mid-Market Account Manager,"Boston, US",open
 2026-12-09,smartrecruiters_freshworks,744000139157999,FRESHWORKS,Lead - Solution Engineer,"Boston, US",closed
@@ -2110,7 +2107,6 @@
 2026-12-12,smartrecruiters_freshworks,744000162319504,FRESHWORKS,Director - Global Talent Management,"San Mateo, US",closed
 2026-12-12,smartrecruiters_freshworks,744000162309679,FRESHWORKS,"SVP, Corporate Communications & Brand Marketing","San Mateo, US",closed
 2026-12-12,smartrecruiters_freshworks,744000162746649,FRESHWORKS,Lead - Account Manager,"Paris, France",closed
-2026-12-12,smartrecruiters_freshworks,744000166713875,FRESHWORKS,Enterprise Account Executive,"Paris, France",open
 2026-12-12,smartrecruiters_freshworks,744000166591009,FRESHWORKS,Detection Security Manager,"Chennai, India",open
 2026-12-12,smartrecruiters_freshworks,744000166538199,FRESHWORKS,Director - Global Talent Management,"San Mateo, US",open
 2026-12-12,smartrecruiters_freshworks,744000161457579,FRESHWORKS,Lead - Account Executive,"Paris, France",closed
@@ -2143,8 +2139,6 @@
 2026-12-12,lever_zeta,c3a452d5-0dbe-4ac5-b598-b6828d68cf5d,ZETA,Sr. Executive - Real Estate and Workplace,"Hyderabad, India",closed
 2026-12-13,smartrecruiters_freshworks,744000139157999,FRESHWORKS,Lead - Solution Engineer,"Boston, US",closed
 2026-12-13,smartrecruiters_freshworks,744000139157259,FRESHWORKS,Lead - Solution Engineer,"San Mateo, US",closed
-2026-12-13,smartrecruiters_freshworks,744000166741520,FRESHWORKS,Lead Incident Responder/SOC Analyst,"San Mateo, US",open
-2026-12-13,smartrecruiters_freshworks,744000166727779,FRESHWORKS,Vice President - Corporate Development,"San Mateo, US",open
 2026-12-13,smartrecruiters_freshworks,744000139157999,FRESHWORKS,Lead - Solution Engineer,"Boston, US",closed
 2026-12-13,smartrecruiters_freshworks,744000139157259,FRESHWORKS,Lead - Solution Engineer,"San Mateo, US",closed
 2026-12-13,smartrecruiters_freshworks,744000166741520,FRESHWORKS,Lead Incident Responder/SOC Analyst,"San Mateo, US",open
@@ -2155,7 +2149,27 @@
 2026-12-14,smartrecruiters_freshworks,744000166820929,FRESHWORKS,Enterprise Account Manager,"Paris, France",open
 2026-12-15,lever_cred,3a967a7c-333b-439f-b5e5-5773489bcf20,CRED,associate legal counsel,"Bengaluru, India",open
 2026-12-15,lever_cred,3872db15-6c0d-4711-ad76-85bf935ded1f,CRED,"business analyst – business finance, strategy, and ir","Bengaluru, India",open
+2026-12-15,lever_cred,3a967a7c-333b-439f-b5e5-5773489bcf20,CRED,associate legal counsel,"Bengaluru, India",open
+2026-12-15,lever_cred,3872db15-6c0d-4711-ad76-85bf935ded1f,CRED,"business analyst – business finance, strategy, and ir","Bengaluru, India",open
+2026-12-15,smartrecruiters_freshworks,744000150734040,FRESHWORKS,Lead - Channel Sales,Singapore,closed
+2026-12-15,smartrecruiters_freshworks,744000166877309,FRESHWORKS,Manager - Inside Sales,"Bengaluru, India",open
 2026-12-15,smartrecruiters_freshworks,744000150734040,FRESHWORKS,Lead - Channel Sales,Singapore,closed
 2026-12-15,smartrecruiters_freshworks,744000166877309,FRESHWORKS,Manager - Inside Sales,"Bengaluru, India",open
 2026-12-15,greenhouse_razorpay,4749337005,RAZORPAY SOFTWARE PRIVATE LIMITED,Senior Product Manager,"Bengaluru, India",open
 2026-12-15,greenhouse_razorpay,4762060005,RAZORPAY SOFTWARE PRIVATE LIMITED,Lead Software Development Engineer,"Bengaluru, India",open
+2026-12-15,greenhouse_razorpay,4749337005,RAZORPAY SOFTWARE PRIVATE LIMITED,Senior Product Manager,"Bengaluru, India",open
+2026-12-15,greenhouse_razorpay,4762060005,RAZORPAY SOFTWARE PRIVATE LIMITED,Lead Software Development Engineer,"Bengaluru, India",open
+2026-12-16,smartrecruiters_freshworks,744000141842029,FRESHWORKS,Lead - Business Systems Services,"Chennai, India",closed
+2026-12-16,smartrecruiters_freshworks,744000165847815,FRESHWORKS,Mid-Market Account Executive ,"Boston, US",closed
+2026-12-16,smartrecruiters_freshworks,744000166713875,FRESHWORKS,Enterprise Account Executive,"Paris, France",closed
+2026-12-16,smartrecruiters_freshworks,744000166741520,FRESHWORKS,Lead Incident Responder/SOC Analyst,"San Mateo, US",closed
+2026-12-16,smartrecruiters_freshworks,744000166727779,FRESHWORKS,Vice President - Corporate Development,"San Mateo, US",closed
+2026-12-16,smartrecruiters_freshworks,744000167281645,FRESHWORKS,"Lead Incident Responder/SOC Analyst (US, FedRAMP and Commercial)","San Mateo, US",open
+2026-12-16,smartrecruiters_freshworks,744000167225110,FRESHWORKS,"Senior Director, HR Business Partner - Corporate Functions","San Mateo, US",open
+2026-12-16,smartrecruiters_freshworks,744000167045390,FRESHWORKS,Mid-Market Account Executive ,"Boston, US",open
+2026-12-16,smartrecruiters_freshworks,744000167041199,FRESHWORKS,Senior Director - Revenue Accounting,"San Mateo, US",open
+2026-12-16,smartrecruiters_freshworks,744000167037471,FRESHWORKS,Vice President - Corporate Development,"San Mateo, US",open
+2026-12-16,greenhouse_razorpay,4746961005,RAZORPAY SOFTWARE PRIVATE LIMITED,Lead Software Development Engineer,"Bengaluru, India",open
+2026-12-16,greenhouse_razorpay,4764674005,RAZORPAY SOFTWARE PRIVATE LIMITED,Lead Software Development Engineer,"Bengaluru, India",open
+2026-12-16,greenhouse_razorpay,4762418005,RAZORPAY SOFTWARE PRIVATE LIMITED,Senior Product Marketing Manager,"Bengaluru, India",open
+2026-12-16,lever_zeta,1dabb3c8-c477-4ee5-b300-dbf5d13b7fa9,ZETA,Manager/ Sr. Manager – Learning & Org Development,"Bengaluru, India",closed
