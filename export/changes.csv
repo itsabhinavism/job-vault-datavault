@@ -1,4 +1,26 @@
 ﻿change_id,batch_date,source,company_name,title,change_type,changed_fields,occurred_at
+1555,2026-12-17,smartrecruiters_freshworks,FRESHWORKS,"Lead Incident Responder/SOC Analyst (US, FedRAMP and Commercial)",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-16 19:01:20.672118
+1554,2026-12-17,smartrecruiters_freshworks,FRESHWORKS,Manager - Inside Sales,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-16 19:01:20.672118
+1553,2026-12-17,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Lead Software Development Engineer,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-16 19:01:20.672118
+1552,2026-12-17,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Manager,Growth Marketing",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-16 19:01:20.672118
+1551,2026-12-17,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Senior Manager, Key Accounts",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-16 19:01:20.672118
+1550,2026-12-17,smartrecruiters_freshworks,FRESHWORKS,Senior Manager - Advisory Account Management,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-16 19:01:20.672118
+1549,2026-12-17,smartrecruiters_freshworks,FRESHWORKS,"Director, Digital Experience",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-16 19:01:20.672118
+1548,2026-12-17,smartrecruiters_freshworks,FRESHWORKS,"Head of Solution Engineering, Americas",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-16 19:01:20.672118
+1547,2026-12-17,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Senior Audit Finance,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-16 19:01:20.672118
+1546,2026-12-17,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Manager II - POS ,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-16 19:01:20.672118
+1545,2026-12-17,smartrecruiters_freshworks,FRESHWORKS,Lead - Solution Engineer,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-16 19:01:20.672118
+1544,2026-12-17,lever_zeta,ZETA,Manager – People Tech & Transformation,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-16 19:01:20.672118
+1543,2026-12-17,smartrecruiters_freshworks,FRESHWORKS,"Lead Incident Responder/SOC Analyst (US, FedRAMP and Commercial)",NEW,,2026-12-16 19:01:20.672118
+1542,2026-12-17,smartrecruiters_freshworks,FRESHWORKS,"Director, Digital Experience",NEW,,2026-12-16 19:01:20.672118
+1541,2026-12-17,smartrecruiters_freshworks,FRESHWORKS,"Senior. Director, International Sales Operations",NEW,,2026-12-16 19:01:20.672118
+1540,2026-12-17,smartrecruiters_freshworks,FRESHWORKS,Senior Manager - Advisory Account Management (North America),NEW,,2026-12-16 19:01:20.672118
+1539,2026-12-17,smartrecruiters_freshworks,FRESHWORKS,Manager - Inside Sales (North America),NEW,,2026-12-16 19:01:20.672118
+1538,2026-12-17,smartrecruiters_freshworks,FRESHWORKS,Lead - Business Analyst,NEW,,2026-12-16 19:01:20.672118
+1537,2026-12-17,lever_zeta,ZETA,PostgreSQL Database Administrator II,NEW,,2026-12-16 19:01:20.672118
+1536,2026-12-17,lever_cred,CRED,CRED store- growth and traffic,NEW,,2026-12-16 19:01:20.672118
+1535,2026-12-17,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Manager II - Payment Platforms ,NEW,,2026-12-16 19:01:20.672118
+1534,2026-12-17,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Manager II ,NEW,,2026-12-16 19:01:20.672118
 1533,2026-12-16,smartrecruiters_freshworks,FRESHWORKS,Vice President - Corporate Development,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-15 19:02:28.107216
 1532,2026-12-16,smartrecruiters_freshworks,FRESHWORKS,Lead Incident Responder/SOC Analyst,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-15 19:02:28.107216
 1531,2026-12-16,smartrecruiters_freshworks,FRESHWORKS,Enterprise Account Executive,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-15 19:02:28.107216
@@ -477,25 +499,3 @@
 1058,2026-11-07,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Group Manager, Banking Solutions",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-06 19:01:31.829475
 1057,2026-11-07,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Senior Manager, Sales",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-06 19:01:31.829475
 1056,2026-11-07,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Manager, Banking Alliances",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-06 19:01:31.829475
-1055,2026-11-07,lever_zeta,ZETA,Vice President - Business Development,UPDATED,"{""title"": {""from"": ""Vice President - Sales & Business Development"", ""to"": ""Vice President - Business Development""}}",2026-11-06 19:01:31.829475
-1054,2026-11-06,smartrecruiters_freshworks,FRESHWORKS,Social Media Marketing Manager,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-05 19:03:07.278997
-1053,2026-11-06,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Senior Associate, Mid Market Sales",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-05 19:03:07.278997
-1052,2026-11-06,smartrecruiters_freshworks,FRESHWORKS,Principal - Solution Engineering,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-05 19:03:07.278997
-1051,2026-11-06,smartrecruiters_freshworks,FRESHWORKS,Principal - Solution Engineering,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-05 19:03:07.278997
-1050,2026-11-06,smartrecruiters_freshworks,FRESHWORKS,Director - GTM Systems Architecture,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-05 19:03:07.278997
-1049,2026-11-06,smartrecruiters_freshworks,FRESHWORKS,Senior Manager - Employee Relations,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-05 19:03:07.278997
-1048,2026-11-06,lever_zeta,ZETA,Specialist - People Partner,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-05 19:03:07.278997
-1047,2026-11-06,lever_zeta,ZETA,SIEM & SecOps Engineer II,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-05 19:03:07.278997
-1046,2026-11-06,lever_zeta,ZETA,Corporate Risk and Compliance - Associate II,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-05 19:03:07.278997
-1045,2026-11-06,smartrecruiters_freshworks,FRESHWORKS,Senior Manager - Sales (Expansion) (m/f/d),NEW,,2026-11-05 19:03:07.278997
-1044,2026-11-06,smartrecruiters_freshworks,FRESHWORKS,Lead - Account Executive (m/f/d),NEW,,2026-11-05 19:03:07.278997
-1043,2026-11-06,smartrecruiters_freshworks,FRESHWORKS,Lead Account Manager- UKI,NEW,,2026-11-05 19:03:07.278997
-1042,2026-11-06,smartrecruiters_freshworks,FRESHWORKS,Lead Account Manager- Nordics & Benelux,NEW,,2026-11-05 19:03:07.278997
-1041,2026-11-06,smartrecruiters_freshworks,FRESHWORKS,Lead - Account Executive,NEW,,2026-11-05 19:03:07.278997
-1040,2026-11-06,lever_zeta,ZETA,DevSecOps Engineer II,NEW,,2026-11-05 19:03:07.278997
-1039,2026-11-06,lever_zeta,ZETA,Analyst II - SIEM/SecOps,NEW,,2026-11-05 19:03:07.278997
-1038,2026-11-06,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Engineering Manager,NEW,,2026-11-05 19:03:07.278997
-1037,2026-11-05,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Frontend Engineer ,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-05 09:07:19.052738
-1036,2026-11-05,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Analyst, Financial Operations",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-05 09:07:19.052738
-1035,2026-11-05,lever_zeta,ZETA,Fraud Risk Analyst – US Banking & Payments,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-05 09:07:19.052738
-1034,2026-11-05,smartrecruiters_freshworks,FRESHWORKS,Business Development Manager - NA,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-05 09:07:19.052738
