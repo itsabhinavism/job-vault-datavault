@@ -1,4 +1,23 @@
 ﻿change_id,batch_date,source,company_name,title,change_type,changed_fields,occurred_at
+1574,2026-12-18,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Associate Director, Partnerships",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-17 19:01:52.706182
+1573,2026-12-18,lever_zeta,ZETA,House Manager,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-17 19:01:52.706182
+1572,2026-12-18,smartrecruiters_freshworks,FRESHWORKS,Lead - Revenue Accounting,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-17 19:01:52.706182
+1571,2026-12-18,smartrecruiters_freshworks,FRESHWORKS,Solution Architect,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-17 19:01:52.706182
+1570,2026-12-18,smartrecruiters_freshworks,FRESHWORKS,Account Executive - Enterprise (SLED),CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-17 19:01:52.706182
+1569,2026-12-18,smartrecruiters_freshworks,FRESHWORKS,Deal Desk Strategy Manager,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-17 19:01:52.706182
+1568,2026-12-18,smartrecruiters_freshworks,FRESHWORKS,"RVP Sales, Manufacturing Industry",NEW,,2026-12-17 19:01:52.706182
+1567,2026-12-18,smartrecruiters_freshworks,FRESHWORKS,Vice President - Customer Success,NEW,,2026-12-17 19:01:52.706182
+1566,2026-12-18,smartrecruiters_freshworks,FRESHWORKS,Vice President - Customer Success,NEW,,2026-12-17 19:01:52.706182
+1565,2026-12-18,smartrecruiters_freshworks,FRESHWORKS,Vice President - Customer Success,NEW,,2026-12-17 19:01:52.706182
+1564,2026-12-18,lever_zeta,ZETA,Associate / Sr. Associate- People Experience,NEW,,2026-12-17 19:01:52.706182
+1563,2026-12-18,lever_cred,CRED,regional collection manager hyderabad - flows,NEW,,2026-12-17 19:01:52.706182
+1562,2026-12-18,lever_cred,CRED,regional collection manager Hyd - recoveries,NEW,,2026-12-17 19:01:52.706182
+1561,2026-12-18,lever_cred,CRED,regional collection manager (Delhi) - flows,NEW,,2026-12-17 19:01:52.706182
+1560,2026-12-18,lever_cred,CRED,area collections manager lucknow - flows,NEW,,2026-12-17 19:01:52.706182
+1559,2026-12-18,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Senior Executive, Finance",NEW,,2026-12-17 19:01:52.706182
+1558,2026-12-18,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Manager I ,NEW,,2026-12-17 19:01:52.706182
+1557,2026-12-18,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Manager, Banking Alliances",NEW,,2026-12-17 19:01:52.706182
+1556,2026-12-18,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Executive, Finance",NEW,,2026-12-17 19:01:52.706182
 1555,2026-12-17,smartrecruiters_freshworks,FRESHWORKS,"Lead Incident Responder/SOC Analyst (US, FedRAMP and Commercial)",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-16 19:01:20.672118
 1554,2026-12-17,smartrecruiters_freshworks,FRESHWORKS,Manager - Inside Sales,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-16 19:01:20.672118
 1553,2026-12-17,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Lead Software Development Engineer,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-16 19:01:20.672118
@@ -480,22 +499,3 @@
 1077,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Lead Account Executive – Netherlands (Mid-Market & Enterprise),NEW,,2026-11-09 19:01:50.392397
 1076,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Lead Account Executive – UKI (Mid-Market & Enterprise),NEW,,2026-11-09 19:01:50.392397
 1075,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Senior Manager - Sales (Expansion),NEW,,2026-11-09 19:01:50.392397
-1074,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Account Executive - Strategic,NEW,,2026-11-09 19:01:50.392397
-1073,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Account Executive - Strategic,NEW,,2026-11-09 19:01:50.392397
-1072,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Enterprise Account Executive,NEW,,2026-11-09 19:01:50.392397
-1071,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Enterprise Account Executive,NEW,,2026-11-09 19:01:50.392397
-1070,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Enterprise Account Executive,NEW,,2026-11-09 19:01:50.392397
-1069,2026-11-10,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Associate Manager, AEO",NEW,,2026-11-09 19:01:50.392397
-1068,2026-11-09,lever_cred,CRED,fraud analyst,NEW,,2026-11-09 09:44:34.455738
-1067,2026-11-08,smartrecruiters_freshworks,FRESHWORKS,"Account Manager, Mid-Market",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-07 19:01:37.220881
-1066,2026-11-08,smartrecruiters_freshworks,FRESHWORKS,"Account Manager, Mid-Market",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-07 19:01:37.220881
-1065,2026-11-08,smartrecruiters_freshworks,FRESHWORKS,Account Executive - Mid-Market ,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-07 19:01:37.220881
-1064,2026-11-08,smartrecruiters_freshworks,FRESHWORKS,Account Executive - Mid-Market,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-07 19:01:37.220881
-1063,2026-11-08,smartrecruiters_freshworks,FRESHWORKS,Mid-Market Account Manager,NEW,,2026-11-07 19:01:37.220881
-1062,2026-11-08,smartrecruiters_freshworks,FRESHWORKS,Mid-Market Account Manager,NEW,,2026-11-07 19:01:37.220881
-1061,2026-11-08,smartrecruiters_freshworks,FRESHWORKS,Mid-Market Account Executive ,NEW,,2026-11-07 19:01:37.220881
-1060,2026-11-08,smartrecruiters_freshworks,FRESHWORKS,Mid-Market Account Executive,NEW,,2026-11-07 19:01:37.220881
-1059,2026-11-07,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Analyst, Risk Management",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-06 19:01:31.829475
-1058,2026-11-07,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Group Manager, Banking Solutions",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-06 19:01:31.829475
-1057,2026-11-07,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Senior Manager, Sales",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-06 19:01:31.829475
-1056,2026-11-07,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Manager, Banking Alliances",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-06 19:01:31.829475
