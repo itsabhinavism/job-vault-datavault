@@ -1,4 +1,7 @@
 ﻿change_id,batch_date,source,company_name,title,change_type,changed_fields,occurred_at
+1577,2026-12-19,smartrecruiters_freshworks,FRESHWORKS,"RVP Sales, Manufacturing Industry",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-18 19:01:59.333730
+1576,2026-12-19,smartrecruiters_freshworks,FRESHWORKS,"RVP Sales, Vertical Industry",NEW,,2026-12-18 19:01:59.333730
+1575,2026-12-19,lever_cred,CRED,influencer marketing,NEW,,2026-12-18 19:01:59.333730
 1574,2026-12-18,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Associate Director, Partnerships",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-17 19:01:52.706182
 1573,2026-12-18,lever_zeta,ZETA,House Manager,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-17 19:01:52.706182
 1572,2026-12-18,smartrecruiters_freshworks,FRESHWORKS,Lead - Revenue Accounting,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-17 19:01:52.706182
@@ -496,6 +499,3 @@
 1080,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Enterprise Account Executive – Denmark & Norway,NEW,,2026-11-09 19:01:50.392397
 1079,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Lead Account Manager – Netherlands (Customer Expansion & Retention),NEW,,2026-11-09 19:01:50.392397
 1078,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Lead Account Manager – UK (Customer Expansion & Retention),NEW,,2026-11-09 19:01:50.392397
-1077,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Lead Account Executive – Netherlands (Mid-Market & Enterprise),NEW,,2026-11-09 19:01:50.392397
-1076,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Lead Account Executive – UKI (Mid-Market & Enterprise),NEW,,2026-11-09 19:01:50.392397
-1075,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Senior Manager - Sales (Expansion),NEW,,2026-11-09 19:01:50.392397
