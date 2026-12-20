@@ -1,4 +1,5 @@
 ﻿change_id,batch_date,source,company_name,title,change_type,changed_fields,occurred_at
+1578,2026-12-21,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Lead Software Development Engineer,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-20 19:02:01.932320
 1577,2026-12-19,smartrecruiters_freshworks,FRESHWORKS,"RVP Sales, Manufacturing Industry",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-18 19:01:59.333730
 1576,2026-12-19,smartrecruiters_freshworks,FRESHWORKS,"RVP Sales, Vertical Industry",NEW,,2026-12-18 19:01:59.333730
 1575,2026-12-19,lever_cred,CRED,influencer marketing,NEW,,2026-12-18 19:01:59.333730
@@ -498,4 +499,3 @@
 1081,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Senior Manager - Employee Relations,NEW,,2026-11-09 19:01:50.392397
 1080,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Enterprise Account Executive – Denmark & Norway,NEW,,2026-11-09 19:01:50.392397
 1079,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Lead Account Manager – Netherlands (Customer Expansion & Retention),NEW,,2026-11-09 19:01:50.392397
-1078,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Lead Account Manager – UK (Customer Expansion & Retention),NEW,,2026-11-09 19:01:50.392397
