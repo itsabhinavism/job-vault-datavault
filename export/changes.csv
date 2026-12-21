@@ -1,4 +1,19 @@
 ﻿change_id,batch_date,source,company_name,title,change_type,changed_fields,occurred_at
+1593,2026-12-22,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Executive, Finance",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-21 19:01:00.287151
+1592,2026-12-22,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Manager I ,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-21 19:01:00.287151
+1591,2026-12-22,smartrecruiters_freshworks,FRESHWORKS,Staff Program Manager - Voice of the Customer Programs,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-21 19:01:00.287151
+1590,2026-12-22,lever_zeta,ZETA,Executive Assistant/Senior Executive Assistant,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-21 19:01:00.287151
+1589,2026-12-22,smartrecruiters_freshworks,FRESHWORKS,Lead Account Manager – UK (Customer Expansion & Retention),CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-21 19:01:00.287151
+1588,2026-12-22,smartrecruiters_freshworks,FRESHWORKS,Senior Account Management (EX) - Top Tier NA ,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-21 19:01:00.287151
+1587,2026-12-22,lever_zeta,ZETA,Manager Data Reliability Engineering,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-21 19:01:00.287151
+1586,2026-12-22,lever_cred,CRED,"area collections manager, pune (recoveries)",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-21 19:01:00.287151
+1585,2026-12-22,smartrecruiters_freshworks,FRESHWORKS,Account Executive - Enterprise (SLED),NEW,,2026-12-21 19:01:00.287151
+1584,2026-12-22,smartrecruiters_freshworks,FRESHWORKS,Deal Desk Strategy Manager,NEW,,2026-12-21 19:01:00.287151
+1583,2026-12-22,smartrecruiters_freshworks,FRESHWORKS,Senior Account Management (EX) - Top Tier NA ,NEW,,2026-12-21 19:01:00.287151
+1582,2026-12-22,lever_cred,CRED,"area collections manager, vijaywada (recoveries)",NEW,,2026-12-21 19:01:00.287151
+1581,2026-12-22,lever_cred,CRED,area collections manager -jaipur - Recoveries,NEW,,2026-12-21 19:01:00.287151
+1580,2026-12-22,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Manager II - POS ,NEW,,2026-12-21 19:01:00.287151
+1579,2026-12-22,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Associate Manager, Banking Alliances",NEW,,2026-12-21 19:01:00.287151
 1578,2026-12-21,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Lead Software Development Engineer,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-20 19:02:01.932320
 1577,2026-12-19,smartrecruiters_freshworks,FRESHWORKS,"RVP Sales, Manufacturing Industry",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-18 19:01:59.333730
 1576,2026-12-19,smartrecruiters_freshworks,FRESHWORKS,"RVP Sales, Vertical Industry",NEW,,2026-12-18 19:01:59.333730
@@ -484,18 +499,3 @@
 1096,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Lead Account Manager- Nordics & Benelux,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-09 19:01:50.392397
 1095,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Lead - Account Executive(Benelux and Nordics),CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-09 19:01:50.392397
 1094,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Enterprise Account Executive,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-09 19:01:50.392397
-1093,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Enterprise Account Executive,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-09 19:01:50.392397
-1092,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Account Executive - Strategic,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-09 19:01:50.392397
-1091,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Account Executive - Strategic,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-09 19:01:50.392397
-1090,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Lead - Account Executive,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-09 19:01:50.392397
-1089,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Lead - Solutions Engineer (Verticals),CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-09 19:01:50.392397
-1088,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Lead - Solutions Engineer (Verticals),CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-09 19:01:50.392397
-1087,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Lead - Solutions Engineer (Verticals),CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-09 19:01:50.392397
-1086,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Lead - Solutions Engineer (Verticals),CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-09 19:01:50.392397
-1085,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Lead - Solutions Engineer (Verticals),CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-09 19:01:50.392397
-1084,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Lead - Solutions Engineer (Verticals),CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-09 19:01:50.392397
-1083,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Specialist - Content Creation,NEW,,2026-11-09 19:01:50.392397
-1082,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Director - GTM Systems Architecture,NEW,,2026-11-09 19:01:50.392397
-1081,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Senior Manager - Employee Relations,NEW,,2026-11-09 19:01:50.392397
-1080,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Enterprise Account Executive – Denmark & Norway,NEW,,2026-11-09 19:01:50.392397
-1079,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Lead Account Manager – Netherlands (Customer Expansion & Retention),NEW,,2026-11-09 19:01:50.392397
