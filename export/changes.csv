@@ -1,4 +1,15 @@
 ﻿change_id,batch_date,source,company_name,title,change_type,changed_fields,occurred_at
+1604,2026-12-23,smartrecruiters_freshworks,FRESHWORKS,"Director, Sales (Enterprise/Strategic)",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-22 19:01:55.029987
+1603,2026-12-23,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Manager II,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-22 19:01:55.029987
+1602,2026-12-23,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Executive, Group Compliance",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-22 19:01:55.029987
+1601,2026-12-23,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Senior Associate, Emerging Business",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-22 19:01:55.029987
+1600,2026-12-23,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Senior Associate, Emerging Business",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-22 19:01:55.029987
+1599,2026-12-23,smartrecruiters_freshworks,FRESHWORKS,"RVP, Sales (Enterprise/Strategic)",NEW,,2026-12-22 19:01:55.029987
+1598,2026-12-23,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Senior Product Manager,NEW,,2026-12-22 19:01:55.029987
+1597,2026-12-23,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Marketing Manager ll,UPDATED,"{""title"": {""from"": ""Product Marketing Manager"", ""to"": ""Product Marketing Manager ll""}, ""updated_at"": {""from"": ""2026-12-10T07:28:40-05:00"", ""to"": ""2026-12-22T00:59:25-05:00""}}",2026-12-22 19:01:55.029987
+1596,2026-12-23,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Designer II,NEW,,2026-12-22 19:01:55.029987
+1595,2026-12-23,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Associate Manager, HRBP",NEW,,2026-12-22 19:01:55.029987
+1594,2026-12-23,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Analyst, Financial Operations",NEW,,2026-12-22 19:01:55.029987
 1593,2026-12-22,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Executive, Finance",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-21 19:01:00.287151
 1592,2026-12-22,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Manager I ,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-21 19:01:00.287151
 1591,2026-12-22,smartrecruiters_freshworks,FRESHWORKS,Staff Program Manager - Voice of the Customer Programs,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-21 19:01:00.287151
@@ -488,14 +499,3 @@
 1107,2026-11-11,smartrecruiters_freshworks,FRESHWORKS,Specialist - Content Creation,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-10 19:02:09.966886
 1106,2026-11-11,smartrecruiters_freshworks,FRESHWORKS,Lead - Solution Engineer,NEW,,2026-11-10 19:02:09.966886
 1105,2026-11-11,smartrecruiters_freshworks,FRESHWORKS,Lead Account Manager (Customer Expansion & Retention),NEW,,2026-11-10 19:02:09.966886
-1104,2026-11-11,smartrecruiters_freshworks,FRESHWORKS,Lead - Solution Engineer,NEW,,2026-11-10 19:02:09.966886
-1103,2026-11-11,smartrecruiters_freshworks,FRESHWORKS,Lead - Solution Engineer,NEW,,2026-11-10 19:02:09.966886
-1102,2026-11-11,smartrecruiters_freshworks,FRESHWORKS,Sales Manager,NEW,,2026-11-10 19:02:09.966886
-1101,2026-11-11,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Senior Product Manager,NEW,,2026-11-10 19:02:09.966886
-1100,2026-11-11,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Senior Product Manager,NEW,,2026-11-10 19:02:09.966886
-1099,2026-11-11,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Manager II,NEW,,2026-11-10 19:02:09.966886
-1098,2026-11-11,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Manager II,NEW,,2026-11-10 19:02:09.966886
-1097,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Lead Account Manager- UKI,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-09 19:01:50.392397
-1096,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Lead Account Manager- Nordics & Benelux,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-09 19:01:50.392397
-1095,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Lead - Account Executive(Benelux and Nordics),CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-09 19:01:50.392397
-1094,2026-11-10,smartrecruiters_freshworks,FRESHWORKS,Enterprise Account Executive,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-09 19:01:50.392397
