@@ -1613,7 +1613,6 @@
 2026-11-19,smartrecruiters_freshworks,744000162317264,FRESHWORKS,Deal Desk Strategy Manager,"San Mateo, US",open
 2026-11-19,smartrecruiters_freshworks,744000162316989,FRESHWORKS,Lead Customer Success Manager,"San Mateo, US",open
 2026-11-19,smartrecruiters_freshworks,744000162316081,FRESHWORKS,Lead - Program Management,"San Mateo, US",open
-2026-11-19,smartrecruiters_freshworks,744000162313207,FRESHWORKS,"Senior Director, People Analytics and Workforce Planning","San Mateo, US",open
 2026-11-19,smartrecruiters_freshworks,744000162310705,FRESHWORKS,"Staff Engineer, Web Operations","San Mateo, US",open
 2026-11-19,smartrecruiters_freshworks,744000162312450,FRESHWORKS,Director - Demand Generation,"San Mateo, US",open
 2026-11-19,smartrecruiters_freshworks,744000162314829,FRESHWORKS,Director - Demand Generation,"Boston, US",open
@@ -1726,7 +1725,6 @@
 2026-11-19,smartrecruiters_freshworks,744000162307950,FRESHWORKS,"Head of Solution Engineering, Americas","San Mateo, US",open
 2026-11-19,smartrecruiters_freshworks,744000162292809,FRESHWORKS,Sales Manager (Individual Contributor),"Paris, France",open
 2026-11-19,greenhouse_razorpay,4746948005,RAZORPAY SOFTWARE PRIVATE LIMITED,Lead Security Engineer,"Bengaluru, India",closed
-2026-11-19,greenhouse_razorpay,4754926005,RAZORPAY SOFTWARE PRIVATE LIMITED,Communication Designer,"Bengaluru, India",open
 2026-11-19,greenhouse_razorpay,4746948005,RAZORPAY SOFTWARE PRIVATE LIMITED,Lead Security Engineer,"Bengaluru, India",closed
 2026-11-19,greenhouse_razorpay,4731054005,RAZORPAY SOFTWARE PRIVATE LIMITED,Frontend Engineer ,"Bengaluru, India",open
 2026-11-19,greenhouse_razorpay,4754957005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Analyst, Financial Operations","Bengaluru, India",open
@@ -2240,8 +2238,6 @@
 2026-12-22,lever_cred,91a5f0f1-b11f-412a-a816-ffc8b08a5617,CRED,"area collections manager, pune (recoveries)","Mumbai, India",closed
 2026-12-22,lever_cred,d2c9fa0b-b0c2-455c-97fe-36b7c1918716,CRED,area collections manager -jaipur - Recoveries,Multiple,open
 2026-12-22,lever_cred,f00e9977-9605-434e-952e-2d08377191d9,CRED,"area collections manager, vijaywada (recoveries)",Vijaywada,open
-2026-12-22,smartrecruiters_freshworks,744000144771319,FRESHWORKS,Deal Desk Strategy Manager,"London, UK",open
-2026-12-22,smartrecruiters_freshworks,744000144138279,FRESHWORKS,Account Executive - Enterprise (SLED),"Seattle, US",open
 2026-12-22,smartrecruiters_freshworks,744000159090559,FRESHWORKS,Senior Account Management (EX) - Top Tier NA ,"Chennai, India",closed
 2026-12-22,smartrecruiters_freshworks,744000160586739,FRESHWORKS,Lead Account Manager – UK (Customer Expansion & Retention),"London, UK",closed
 2026-12-22,smartrecruiters_freshworks,744000162312584,FRESHWORKS,Staff Program Manager - Voice of the Customer Programs,"San Mateo, US",closed
@@ -2266,6 +2262,16 @@
 2026-12-22,lever_zeta,210a0182-d6a2-4e80-85ff-a3e9a5df20e7,ZETA,Executive Assistant/Senior Executive Assistant,"Bengaluru, India",closed
 2026-12-23,smartrecruiters_freshworks,744000166313949,FRESHWORKS,"Director, Sales (Enterprise/Strategic)","Boston, US",closed
 2026-12-23,smartrecruiters_freshworks,744000168299699,FRESHWORKS,"RVP, Sales (Enterprise/Strategic)","Boston, US",open
+2026-12-23,smartrecruiters_freshworks,744000166313949,FRESHWORKS,"Director, Sales (Enterprise/Strategic)","Boston, US",closed
+2026-12-23,smartrecruiters_freshworks,744000168299699,FRESHWORKS,"RVP, Sales (Enterprise/Strategic)","Boston, US",open
+2026-12-23,greenhouse_razorpay,4749803005,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Marketing Manager ll,"Bengaluru, India",open
+2026-12-23,greenhouse_razorpay,4759912005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Senior Associate, Emerging Business","Bengaluru, India",closed
+2026-12-23,greenhouse_razorpay,4759906005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Senior Associate, Emerging Business","Bengaluru, India",closed
+2026-12-23,greenhouse_razorpay,4761661005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Executive, Group Compliance","Bengaluru, India",closed
+2026-12-23,greenhouse_razorpay,4755657005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Associate Manager, HRBP","Bengaluru, India",open
+2026-12-23,greenhouse_razorpay,4759463005,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Manager II,"Bengaluru, India",closed
+2026-12-23,greenhouse_razorpay,4759115005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Analyst, Financial Operations","Bengaluru, India",open
+2026-12-23,greenhouse_razorpay,4694507005,RAZORPAY SOFTWARE PRIVATE LIMITED,Senior Product Manager,"Bengaluru, India",open
 2026-12-23,greenhouse_razorpay,4749803005,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Marketing Manager ll,"Bengaluru, India",open
 2026-12-23,greenhouse_razorpay,4757185005,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Designer II,"Bengaluru, India",open
 2026-12-23,greenhouse_razorpay,4759912005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Senior Associate, Emerging Business","Bengaluru, India",closed
@@ -2275,3 +2281,12 @@
 2026-12-23,greenhouse_razorpay,4759463005,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Manager II,"Bengaluru, India",closed
 2026-12-23,greenhouse_razorpay,4759115005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Analyst, Financial Operations","Bengaluru, India",open
 2026-12-23,greenhouse_razorpay,4694507005,RAZORPAY SOFTWARE PRIVATE LIMITED,Senior Product Manager,"Bengaluru, India",open
+2026-12-24,smartrecruiters_freshworks,744000144771319,FRESHWORKS,Deal Desk Strategy Manager,"London, UK",closed
+2026-12-24,smartrecruiters_freshworks,744000144138279,FRESHWORKS,Account Executive - Enterprise (SLED),"Seattle, US",closed
+2026-12-24,smartrecruiters_freshworks,744000162313207,FRESHWORKS,"Senior Director, People Analytics and Workforce Planning","San Mateo, US",closed
+2026-12-24,smartrecruiters_freshworks,744000168800351,FRESHWORKS,Senior Graphic Designer,"Boston, US",open
+2026-12-24,smartrecruiters_freshworks,744000168800479,FRESHWORKS,Senior Graphic Designer,"San Mateo, US",open
+2026-12-24,smartrecruiters_freshworks,744000168700409,FRESHWORKS,Senior SOC Analyst,"Bengaluru, India",open
+2026-12-24,greenhouse_razorpay,4754926005,RAZORPAY SOFTWARE PRIVATE LIMITED,Communication Designer,"Bengaluru, India",closed
+2026-12-24,greenhouse_razorpay,4757185005,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Designer II,"Bengaluru, India",closed
+2026-12-24,greenhouse_razorpay,4764692005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Analyst, Risk Management","Bengaluru, India",open
