@@ -1,4 +1,8 @@
 ﻿change_id,batch_date,source,company_name,title,change_type,changed_fields,occurred_at
+1617,2026-12-25,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Lead Software Development Engineer,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-24 19:01:06.501299
+1616,2026-12-25,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Associate Manager, HRBP",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-24 19:01:06.501299
+1615,2026-12-25,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Manager, Risk Management",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-24 19:01:06.501299
+1614,2026-12-25,lever_zeta,ZETA,Senior Product Manager/ Lead Product Manager,NEW,,2026-12-24 19:01:06.501299
 1613,2026-12-24,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Designer II,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-23 19:01:31.286787
 1612,2026-12-24,smartrecruiters_freshworks,FRESHWORKS,"Senior Director, People Analytics and Workforce Planning",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-23 19:01:31.286787
 1611,2026-12-24,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Communication Designer,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-23 19:01:31.286787
@@ -495,7 +499,3 @@
 1120,2026-11-12,smartrecruiters_freshworks,FRESHWORKS,"Director, Integrated Marketing",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-11 19:01:50.561602
 1119,2026-11-12,smartrecruiters_freshworks,FRESHWORKS,Account Executive Enterprise -  Manufacturing ,NEW,,2026-11-11 19:01:50.561602
 1118,2026-11-12,smartrecruiters_freshworks,FRESHWORKS,Senior Analyst - Order Management,NEW,,2026-11-11 19:01:50.561602
-1117,2026-11-12,smartrecruiters_freshworks,FRESHWORKS,Lead - Account Manager,NEW,,2026-11-11 19:01:50.561602
-1116,2026-11-12,smartrecruiters_freshworks,FRESHWORKS,"Director, Sales (Enterprise/Strategic)",NEW,,2026-11-11 19:01:50.561602
-1115,2026-11-12,lever_zeta,ZETA,Technical Support Engineer II,NEW,,2026-11-11 19:01:50.561602
-1114,2026-11-12,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Cluster Manager, Bank Retail",NEW,,2026-11-11 19:01:50.561602
