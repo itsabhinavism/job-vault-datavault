@@ -1,4 +1,13 @@
 ﻿change_id,batch_date,source,company_name,title,change_type,changed_fields,occurred_at
+1644,2026-12-31,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Senior Software Development Engineer,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-30 19:01:45.922188
+1643,2026-12-31,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Communication Designer,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-30 19:01:45.922188
+1642,2026-12-31,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Analyst, Financial Operations",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-30 19:01:45.922188
+1641,2026-12-31,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Manager II ,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-30 19:01:45.922188
+1640,2026-12-31,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Manager II - AI ,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-30 19:01:45.922188
+1639,2026-12-31,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Designer II,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-30 19:01:45.922188
+1638,2026-12-31,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Manager II - Payment Methods ,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-30 19:01:45.922188
+1637,2026-12-31,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Manager II - POS ,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-30 19:01:45.922188
+1636,2026-12-31,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Manager, Enterprise Partnership",NEW,,2026-12-30 19:01:45.922188
 1635,2026-12-30,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Analyst, Financial Operations",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-29 19:01:51.830253
 1634,2026-12-30,smartrecruiters_freshworks,FRESHWORKS,"Lead Incident Responder/SOC Analyst (US, FedRAMP and Commercial)",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-29 19:01:51.830253
 1633,2026-12-30,lever_cred,CRED,"business analyst – business finance, strategy, and ir",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-29 19:01:51.830253
@@ -490,12 +499,3 @@
 1147,2026-11-14,smartrecruiters_freshworks,FRESHWORKS,Lead - Account Manager (Italian and Spanish Speaking),CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-13 19:01:37.941884
 1146,2026-11-14,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Associate Manager, Startup Hunting",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-13 19:01:37.941884
 1145,2026-11-14,smartrecruiters_freshworks,FRESHWORKS,Senior Manager - Program Management,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-13 19:01:37.941884
-1144,2026-11-14,smartrecruiters_freshworks,FRESHWORKS,Senior Analyst - Cybersecurity Risk & Compliance,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-13 19:01:37.941884
-1143,2026-11-14,smartrecruiters_freshworks,FRESHWORKS,Staff Product Manager,NEW,,2026-11-13 19:01:37.941884
-1142,2026-11-14,smartrecruiters_freshworks,FRESHWORKS,Senior Product Manager,NEW,,2026-11-13 19:01:37.941884
-1141,2026-11-14,smartrecruiters_freshworks,FRESHWORKS,Lead - Solution Engineer,NEW,,2026-11-13 19:01:37.941884
-1140,2026-11-14,smartrecruiters_freshworks,FRESHWORKS,Lead - Account Manager,NEW,,2026-11-13 19:01:37.941884
-1139,2026-11-14,smartrecruiters_freshworks,FRESHWORKS,Lead - Account Executive,NEW,,2026-11-13 19:01:37.941884
-1138,2026-11-14,lever_zeta,ZETA,Product Manager II,NEW,,2026-11-13 19:01:37.941884
-1137,2026-11-14,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Manager, Risk Management",NEW,,2026-11-13 19:01:37.941884
-1136,2026-11-14,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Associate Manager, Growth Marketing",NEW,,2026-11-13 19:01:37.941884
