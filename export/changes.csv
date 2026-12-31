@@ -1,4 +1,12 @@
 ﻿change_id,batch_date,source,company_name,title,change_type,changed_fields,occurred_at
+1652,2027-01-01,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Associate Manager, Banking Alliances",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-31 19:02:07.099101
+1651,2027-01-01,smartrecruiters_freshworks,FRESHWORKS,Vice President - Customer Success,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-31 19:02:07.099101
+1650,2027-01-01,smartrecruiters_freshworks,FRESHWORKS,Vice President - Customer Success,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-31 19:02:07.099101
+1649,2027-01-01,smartrecruiters_freshworks,FRESHWORKS,Vice President - Customer Success,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-31 19:02:07.099101
+1648,2027-01-01,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Senior Executive, Finance",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-31 19:02:07.099101
+1647,2027-01-01,smartrecruiters_freshworks,FRESHWORKS,Vice President - Customer Success,NEW,,2026-12-31 19:02:07.099101
+1646,2027-01-01,smartrecruiters_freshworks,FRESHWORKS,Vice President - Customer Success,NEW,,2026-12-31 19:02:07.099101
+1645,2027-01-01,smartrecruiters_freshworks,FRESHWORKS,Vice President - Customer Success,NEW,,2026-12-31 19:02:07.099101
 1644,2026-12-31,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Senior Software Development Engineer,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-30 19:01:45.922188
 1643,2026-12-31,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Communication Designer,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-30 19:01:45.922188
 1642,2026-12-31,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Analyst, Financial Operations",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-30 19:01:45.922188
@@ -491,11 +499,3 @@
 1155,2026-11-18,smartrecruiters_freshworks,FRESHWORKS,Business Development Manager,NEW,,2026-11-17 19:01:35.391665
 1154,2026-11-18,smartrecruiters_freshworks,FRESHWORKS,Senior Customer Success Manager,NEW,,2026-11-17 19:01:35.391665
 1153,2026-11-17,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Associate Manager, Growth Marketing",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-16 19:01:43.121334
-1152,2026-11-17,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Manager, Risk Management",UPDATED,"{""updated_at"": {""from"": ""2026-11-13T05:55:47-05:00"", ""to"": ""2026-11-16T05:01:59-05:00""}}",2026-11-16 19:01:43.121334
-1151,2026-11-17,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Lead Security Engineer,NEW,,2026-11-16 19:01:43.121334
-1150,2026-11-15,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,Technical Account Manager ,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-14 19:01:58.661360
-1149,2026-11-14,smartrecruiters_freshworks,FRESHWORKS,Lead - Account Manager,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-13 19:01:37.941884
-1148,2026-11-14,smartrecruiters_freshworks,FRESHWORKS,Lead - Account Executive,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-13 19:01:37.941884
-1147,2026-11-14,smartrecruiters_freshworks,FRESHWORKS,Lead - Account Manager (Italian and Spanish Speaking),CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-13 19:01:37.941884
-1146,2026-11-14,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Associate Manager, Startup Hunting",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-13 19:01:37.941884
-1145,2026-11-14,smartrecruiters_freshworks,FRESHWORKS,Senior Manager - Program Management,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-13 19:01:37.941884

@@ -2188,9 +2188,6 @@
 2026-12-18,lever_cred,20ff5ed8-7186-430f-a56f-8f1fac83b0c3,CRED,regional collection manager hyderabad - flows,"Hyderabad, India",open
 2026-12-18,smartrecruiters_freshworks,744000142843669,FRESHWORKS,Solution Architect,"Chennai, India",closed
 2026-12-18,smartrecruiters_freshworks,744000157974929,FRESHWORKS,Lead - Revenue Accounting,"Bengaluru, India",closed
-2026-12-18,smartrecruiters_freshworks,744000167702679,FRESHWORKS,Vice President - Customer Success,"London, UK",open
-2026-12-18,smartrecruiters_freshworks,744000167698079,FRESHWORKS,Vice President - Customer Success,"Boston, US",open
-2026-12-18,smartrecruiters_freshworks,744000167697728,FRESHWORKS,Vice President - Customer Success,"San Mateo, US",open
 2026-12-18,smartrecruiters_freshworks,744000144771319,FRESHWORKS,Deal Desk Strategy Manager,"London, UK",closed
 2026-12-18,smartrecruiters_freshworks,744000144138279,FRESHWORKS,Account Executive - Enterprise (SLED),"Seattle, US",closed
 2026-12-18,smartrecruiters_freshworks,744000142843669,FRESHWORKS,Solution Architect,"Chennai, India",closed
@@ -2199,7 +2196,6 @@
 2026-12-18,smartrecruiters_freshworks,744000167698079,FRESHWORKS,Vice President - Customer Success,"Boston, US",open
 2026-12-18,smartrecruiters_freshworks,744000167697728,FRESHWORKS,Vice President - Customer Success,"San Mateo, US",open
 2026-12-18,smartrecruiters_freshworks,744000167532599,FRESHWORKS,"RVP Sales, Manufacturing Industry","Chicago, US",open
-2026-12-18,greenhouse_razorpay,4762396005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Senior Executive, Finance","Bengaluru, India",open
 2026-12-18,greenhouse_razorpay,4753012005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Associate Director, Partnerships",US,closed
 2026-12-18,greenhouse_razorpay,4751749005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Manager, Banking Alliances","Mumbai, India",open
 2026-12-18,greenhouse_razorpay,4762435005,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Manager I ,"Bengaluru, India",open
@@ -2237,7 +2233,6 @@
 2026-12-22,smartrecruiters_freshworks,744000168162185,FRESHWORKS,Senior Account Management (EX) - Top Tier NA ,"Bengaluru, India",open
 2026-12-22,greenhouse_razorpay,4762435005,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Manager I ,"Bengaluru, India",closed
 2026-12-22,greenhouse_razorpay,4765352005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Executive, Finance","Bengaluru, India",closed
-2026-12-22,greenhouse_razorpay,4765710005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Associate Manager, Banking Alliances","Gurugram, India",open
 2026-12-22,greenhouse_razorpay,4715389005,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Manager II - POS ,"Bengaluru, India",open
 2026-12-22,greenhouse_razorpay,4762435005,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Manager I ,"Bengaluru, India",closed
 2026-12-22,greenhouse_razorpay,4765352005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Executive, Finance","Bengaluru, India",closed
@@ -2330,3 +2325,20 @@
 2026-12-31,greenhouse_razorpay,4759115005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Analyst, Financial Operations","Bengaluru, India",closed
 2026-12-31,greenhouse_razorpay,4754447005,RAZORPAY SOFTWARE PRIVATE LIMITED,Communication Designer,"Bengaluru, India",closed
 2026-12-31,greenhouse_razorpay,4767141005,RAZORPAY SOFTWARE PRIVATE LIMITED,Senior Software Development Engineer,"Bengaluru, India",closed
+2026-12-31,greenhouse_razorpay,4715389005,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Manager II - POS ,"Bengaluru, India",closed
+2026-12-31,greenhouse_razorpay,4727236005,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Manager II - Payment Methods ,"Bengaluru, India",closed
+2026-12-31,greenhouse_razorpay,4757185005,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Designer II,"Bengaluru, India",closed
+2026-12-31,greenhouse_razorpay,4750360005,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Manager II - AI ,"Bengaluru, India",closed
+2026-12-31,greenhouse_razorpay,4756464005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Manager, Enterprise Partnership","Gurugram, India",open
+2026-12-31,greenhouse_razorpay,4759465005,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Manager II ,"Bengaluru, India",closed
+2026-12-31,greenhouse_razorpay,4759115005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Analyst, Financial Operations","Bengaluru, India",closed
+2026-12-31,greenhouse_razorpay,4754447005,RAZORPAY SOFTWARE PRIVATE LIMITED,Communication Designer,"Bengaluru, India",closed
+2026-12-31,greenhouse_razorpay,4767141005,RAZORPAY SOFTWARE PRIVATE LIMITED,Senior Software Development Engineer,"Bengaluru, India",closed
+2027-01-01,smartrecruiters_freshworks,744000167702679,FRESHWORKS,Vice President - Customer Success,"London, UK",closed
+2027-01-01,smartrecruiters_freshworks,744000167698079,FRESHWORKS,Vice President - Customer Success,"Boston, US",closed
+2027-01-01,smartrecruiters_freshworks,744000167697728,FRESHWORKS,Vice President - Customer Success,"San Mateo, US",closed
+2027-01-01,smartrecruiters_freshworks,744000169446499,FRESHWORKS,Vice President - Customer Success,"London, UK",open
+2027-01-01,smartrecruiters_freshworks,744000169446389,FRESHWORKS,Vice President - Customer Success,"Boston, US",open
+2027-01-01,smartrecruiters_freshworks,744000169446199,FRESHWORKS,Vice President - Customer Success,"San Mateo, US",open
+2027-01-01,greenhouse_razorpay,4762396005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Senior Executive, Finance","Bengaluru, India",closed
+2027-01-01,greenhouse_razorpay,4765710005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Associate Manager, Banking Alliances","Gurugram, India",closed
