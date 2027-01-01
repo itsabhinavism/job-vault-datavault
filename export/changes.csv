@@ -1,4 +1,10 @@
 ﻿change_id,batch_date,source,company_name,title,change_type,changed_fields,occurred_at
+1658,2027-01-02,smartrecruiters_freshworks,FRESHWORKS,Vice President - Customer Success,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2027-01-01 19:01:50.898357
+1657,2027-01-02,smartrecruiters_freshworks,FRESHWORKS,Vice President - Customer Success,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2027-01-01 19:01:50.898357
+1656,2027-01-02,smartrecruiters_freshworks,FRESHWORKS,Vice President - Customer Success,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2027-01-01 19:01:50.898357
+1655,2027-01-02,smartrecruiters_freshworks,FRESHWORKS,Solution Architect,NEW,,2027-01-01 19:01:50.898357
+1654,2027-01-02,smartrecruiters_freshworks,FRESHWORKS,Account Executive - Enterprise (SLED),NEW,,2027-01-01 19:01:50.898357
+1653,2027-01-02,smartrecruiters_freshworks,FRESHWORKS,Deal Desk Strategy Manager,NEW,,2027-01-01 19:01:50.898357
 1652,2027-01-01,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Associate Manager, Banking Alliances",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-31 19:02:07.099101
 1651,2027-01-01,smartrecruiters_freshworks,FRESHWORKS,Vice President - Customer Success,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-31 19:02:07.099101
 1650,2027-01-01,smartrecruiters_freshworks,FRESHWORKS,Vice President - Customer Success,CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-12-31 19:02:07.099101
@@ -493,9 +499,3 @@
 1161,2026-11-18,smartrecruiters_freshworks,FRESHWORKS,Lead - Solution Engineer,NEW,,2026-11-17 19:01:35.391665
 1160,2026-11-18,smartrecruiters_freshworks,FRESHWORKS,Lead - Solution Engineer,NEW,,2026-11-17 19:01:35.391665
 1159,2026-11-18,smartrecruiters_freshworks,FRESHWORKS,Specialist - Content Creation,NEW,,2026-11-17 19:01:35.391665
-1158,2026-11-18,smartrecruiters_freshworks,FRESHWORKS,Account Executive (Canada),NEW,,2026-11-17 19:01:35.391665
-1157,2026-11-18,smartrecruiters_freshworks,FRESHWORKS,Business Development Manager DACH (m/f/d),NEW,,2026-11-17 19:01:35.391665
-1156,2026-11-18,smartrecruiters_freshworks,FRESHWORKS,Business Development Manager,NEW,,2026-11-17 19:01:35.391665
-1155,2026-11-18,smartrecruiters_freshworks,FRESHWORKS,Business Development Manager,NEW,,2026-11-17 19:01:35.391665
-1154,2026-11-18,smartrecruiters_freshworks,FRESHWORKS,Senior Customer Success Manager,NEW,,2026-11-17 19:01:35.391665
-1153,2026-11-17,greenhouse_razorpay,RAZORPAY SOFTWARE PRIVATE LIMITED,"Associate Manager, Growth Marketing",CLOSED,"{""status"": {""from"": ""open"", ""to"": ""closed""}}",2026-11-16 19:01:43.121334

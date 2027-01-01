@@ -2186,7 +2186,6 @@
 2026-12-18,lever_cred,5c6aa139-326a-4bc4-9990-76786a2a202a,CRED,area collections manager lucknow - flows,"Lucknow, India",open
 2026-12-18,lever_cred,2dc58a94-343a-4938-859a-3b7c81863e58,CRED,regional collection manager Hyd - recoveries,"Hyderabad, India",open
 2026-12-18,lever_cred,20ff5ed8-7186-430f-a56f-8f1fac83b0c3,CRED,regional collection manager hyderabad - flows,"Hyderabad, India",open
-2026-12-18,smartrecruiters_freshworks,744000142843669,FRESHWORKS,Solution Architect,"Chennai, India",closed
 2026-12-18,smartrecruiters_freshworks,744000157974929,FRESHWORKS,Lead - Revenue Accounting,"Bengaluru, India",closed
 2026-12-18,smartrecruiters_freshworks,744000144771319,FRESHWORKS,Deal Desk Strategy Manager,"London, UK",closed
 2026-12-18,smartrecruiters_freshworks,744000144138279,FRESHWORKS,Account Executive - Enterprise (SLED),"Seattle, US",closed
@@ -2260,8 +2259,6 @@
 2026-12-23,greenhouse_razorpay,4759463005,RAZORPAY SOFTWARE PRIVATE LIMITED,Product Manager II,"Bengaluru, India",closed
 2026-12-23,greenhouse_razorpay,4759115005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Analyst, Financial Operations","Bengaluru, India",open
 2026-12-23,greenhouse_razorpay,4694507005,RAZORPAY SOFTWARE PRIVATE LIMITED,Senior Product Manager,"Bengaluru, India",open
-2026-12-24,smartrecruiters_freshworks,744000144771319,FRESHWORKS,Deal Desk Strategy Manager,"London, UK",closed
-2026-12-24,smartrecruiters_freshworks,744000144138279,FRESHWORKS,Account Executive - Enterprise (SLED),"Seattle, US",closed
 2026-12-24,smartrecruiters_freshworks,744000162313207,FRESHWORKS,"Senior Director, People Analytics and Workforce Planning","San Mateo, US",closed
 2026-12-24,smartrecruiters_freshworks,744000168800351,FRESHWORKS,Senior Graphic Designer,"Boston, US",open
 2026-12-24,smartrecruiters_freshworks,744000168800479,FRESHWORKS,Senior Graphic Designer,"San Mateo, US",open
@@ -2337,8 +2334,19 @@
 2027-01-01,smartrecruiters_freshworks,744000167702679,FRESHWORKS,Vice President - Customer Success,"London, UK",closed
 2027-01-01,smartrecruiters_freshworks,744000167698079,FRESHWORKS,Vice President - Customer Success,"Boston, US",closed
 2027-01-01,smartrecruiters_freshworks,744000167697728,FRESHWORKS,Vice President - Customer Success,"San Mateo, US",closed
+2027-01-01,smartrecruiters_freshworks,744000167702679,FRESHWORKS,Vice President - Customer Success,"London, UK",closed
+2027-01-01,smartrecruiters_freshworks,744000167698079,FRESHWORKS,Vice President - Customer Success,"Boston, US",closed
+2027-01-01,smartrecruiters_freshworks,744000167697728,FRESHWORKS,Vice President - Customer Success,"San Mateo, US",closed
 2027-01-01,smartrecruiters_freshworks,744000169446499,FRESHWORKS,Vice President - Customer Success,"London, UK",open
 2027-01-01,smartrecruiters_freshworks,744000169446389,FRESHWORKS,Vice President - Customer Success,"Boston, US",open
 2027-01-01,smartrecruiters_freshworks,744000169446199,FRESHWORKS,Vice President - Customer Success,"San Mateo, US",open
 2027-01-01,greenhouse_razorpay,4762396005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Senior Executive, Finance","Bengaluru, India",closed
 2027-01-01,greenhouse_razorpay,4765710005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Associate Manager, Banking Alliances","Gurugram, India",closed
+2027-01-01,greenhouse_razorpay,4762396005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Senior Executive, Finance","Bengaluru, India",closed
+2027-01-01,greenhouse_razorpay,4765710005,RAZORPAY SOFTWARE PRIVATE LIMITED,"Associate Manager, Banking Alliances","Gurugram, India",closed
+2027-01-02,smartrecruiters_freshworks,744000144771319,FRESHWORKS,Deal Desk Strategy Manager,"London, UK",open
+2027-01-02,smartrecruiters_freshworks,744000144138279,FRESHWORKS,Account Executive - Enterprise (SLED),"Seattle, US",open
+2027-01-02,smartrecruiters_freshworks,744000142843669,FRESHWORKS,Solution Architect,"Chennai, India",open
+2027-01-02,smartrecruiters_freshworks,744000169446499,FRESHWORKS,Vice President - Customer Success,"London, UK",closed
+2027-01-02,smartrecruiters_freshworks,744000169446389,FRESHWORKS,Vice President - Customer Success,"Boston, US",closed
+2027-01-02,smartrecruiters_freshworks,744000169446199,FRESHWORKS,Vice President - Customer Success,"San Mateo, US",closed
